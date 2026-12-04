@@ -44,12 +44,14 @@
 }
 
 % [left-aligned bold text] <SPACE> [right-aligned text] (Title, Duration)
-\newcommand{\lrLabel}[2]{
+\newcommand{\lrLabel}[3]{
     \item[]
-    \begin{tabular*}{1\textwidth}{l@{\extracolsep{\fill}}r}
-        \textbf{#1} & #2
-    \end{tabular*}
-    \vspace{-1.2em}
+    \noindent
+    \begin{tabularx}{\textwidth}{Xr}
+        \textbf{#1} & #2 \\
+    \end{tabularx}
+    #3
+    \vspace{-0.7em}
 }
 
 % [bold text]: [plain text] (Coursework, Skills, etc.)
