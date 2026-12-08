@@ -62,12 +62,6 @@
 \bulletedItem{Scaled asynchronous PPO/GRPO/RLVR training using AReaL on Ray to maximize throughput under high tool latency, coordinating rollout workers with sandboxes on a Kubernetes cluster across 8-GPU machines.}
 \indentedListEnd
 
-\lrHeading{Georgia Tech, EIC Lab}{Undergraduate Researcher, Hardware Design}{Feb. 2026 -- May 2026}
-\indentedListStart
-\bulletedItem{Released \textbf{\href{https://github.com/cs3220-research/rtl-universe}{RTL-Universe}}, a frontier-difficulty benchmark for LLM agents on Verilog/RTL hardware design, where agents must recreate complete IP designs from only the testbench and verification infrastructure, using Verilator, Yosys, and Icarus Verilog for functional verification.}
-\bulletedItem{Developed the agent harness used to evaluate frontier models on the benchmark's industry-relevant design tasks.}
-\indentedListEnd
-
 \lrHeading{DuckAI}{AI Research Lead}{Aug. 2023 -- Present}
 \indentedListStart
 \bulletedItem{Engineered \textbf{DuckTrack}, a cross-platform computer-use capture tool adopted by \href{https://os-world.github.io/}{OSWorld} and \href{https://opencua.xlang.ai/}{OpenCUA} for benchmarking and foundation model training.}
@@ -80,6 +74,12 @@
 % ----------------------------------------------------------------------------
 \section{Selected Projects}
 \listStart
+
+\lrLabel{\href{https://broyojo.com/elberta/}{Elberta: An Open RISC-V SoC for Local AI Agents}}{Oct. 2026 -- Nov. 2026}
+\indentedListStart
+\bulletedItem{From my one-paragraph brief, directed an autonomous coding agent (Claude Opus 5.5) that wrote all 29K lines in 3 weeks of a Linux-capable RISC-V SoC whose INT8$\times$INT4 accelerator shares coherent virtual memory with the CPU, plus its PyTorch device and inference engine. With Yingyan (Celine) Lin's EIC Lab.}
+\bulletedItem{Ran Qwen3.5-9B token-exact on an FPGA prototype, closed timing at 1 GHz on a placed-and-routed 28 nm test chip, and searched 200,000 designs with a board-calibrated cost model; the projected 4 nm chip serves 32 agents at 44 tok/s each for \$0.0055 per million tokens, 11$\times$ cheaper than an M4 Mac mini.}
+\indentedListEnd
 
 \lrLabel{\href{https://broyojo.com/python-formalization/}{Formalizing CPython}}{Oct. 2026 -- Present}
 \indentedListStart
