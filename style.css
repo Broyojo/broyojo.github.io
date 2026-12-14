@@ -369,6 +369,8 @@ footer {
     font-size: 0.82rem;
     color: var(--text-muted);
     border-top: 1px solid var(--divider);
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
 }
 
 /* ── Responsive ── */
